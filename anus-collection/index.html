@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anu's Collection</title>
+  <meta name="description" content="Anu's Collection – kurtis, anarkalis, festive dresses and shirts for women. Browse the collection and order directly on WhatsApp.">
+  <meta name="theme-color" content="#3b0e15">
+  <link rel="icon" type="image/png" href="images/brand/favicon.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Jost:wght@300;400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Tailwind CSS (compiled – see tools/tailwind.config.js) -->
+  <link rel="stylesheet" href="css/tailwind.css">
+</head>
+
+<body class="bg-cream text-ink font-sans antialiased">
+
+  <!-- ================= HEADER ================= -->
+  <header id="siteHeader" class="sticky top-0 z-40 bg-cream/90 backdrop-blur-md border-b border-transparent transition-[border-color,box-shadow] duration-300">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
+      <a href="#home" class="flex items-center gap-3 shrink-0" aria-label="Anu's Collection home">
+        <img src="images/brand/logo.png" alt="" width="48" height="48" class="h-10 w-10 sm:h-12 sm:w-12 rounded-full shadow-sm">
+        <span class="font-display text-xl sm:text-2xl tracking-wide text-wine leading-none">Anu's <span class="italic text-gold-dark">Collection</span></span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-10 text-[15px]" aria-label="Main">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#collection" class="nav-link">Collections</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a data-wa-general target="_blank" rel="noopener" class="wa-btn hidden sm:inline-flex h-11 px-5 text-sm" aria-label="Chat on WhatsApp">
+          <svg class="wa-icon h-5 w-5" viewBox="0 0 32 32" aria-hidden="true"><use href="#i-wa"/></svg>
+          <span>WhatsApp</span>
+        </a>
+        <a data-wa-general target="_blank" rel="noopener" class="sm:hidden grid place-items-center h-11 w-11 rounded-full bg-[#25d366] text-white" aria-label="Chat on WhatsApp">
+          <svg class="h-5 w-5" viewBox="0 0 32 32" aria-hidden="true"><use href="#i-wa"/></svg>
+        </a>
+        <button id="menuBtn" class="md:hidden grid place-items-center h-11 w-11 rounded-full text-wine hover:bg-blush/60" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+          <svg class="h-6 w-6" aria-hidden="true"><use href="#i-menu"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <nav id="mobileNav" class="md:hidden grid grid-rows-[0fr] transition-[grid-template-rows] duration-300" aria-label="Mobile">
+      <div class="overflow-hidden">
+        <div class="px-4 pb-5 pt-1 flex flex-col text-lg font-display">
+          <a href="#home" class="mobile-link">Home</a>
+          <a href="#collection" class="mobile-link">Collections</a>
+          <a href="#about" class="mobile-link">About</a>
+          <a href="#contact" class="mobile-link">Contact</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section id="home" class="hero relative overflow-hidden bg-wine text-cream">
+      <div class="hero-pattern absolute inset-0 pointer-events-none" aria-hidden="true"></div>
+
+      <div class="relative mx-auto max-w-7xl px-5 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-24 hero-grid">
+        <!-- Copy -->
+        <div class="hero-title text-center lg:text-left reveal">
+          <p class="font-script text-gold-light text-3xl sm:text-4xl">Style. Elegance. You.</p>
+          <h1 class="mt-3 font-display font-medium leading-[1.02] text-[clamp(2.75rem,8vw,5.75rem)] tracking-tight">
+            Anu's<br class="hidden lg:block"> Collection
+          </h1>
+          <div class="ornament my-6 mx-auto lg:mx-0" aria-hidden="true"><span></span><i></i><span></span></div>
+          <p class="font-display italic text-gold-light text-[clamp(1.35rem,2.6vw,1.9rem)]">Elegance in Every Thread</p>
+        </div>
+        <div class="hero-body text-center lg:text-left reveal" style="--d:.1s">
+          <p class="lg:mt-5 max-w-xl mx-auto lg:mx-0 text-cream/80 text-[17px] leading-relaxed font-light">
+            Hand-picked kurtis, flowing anarkalis, festive dresses and easy everyday shirts — chosen for the way they drape, the details they carry and how good they feel to wear. New pieces arrive every season.
+          </p>
+          <div class="mt-8 flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
+            <a href="#collection" class="btn-gold h-12 px-8">
+              Explore Collection <svg class="h-4 w-4" aria-hidden="true"><use href="#i-arrow-down"/></svg>
+            </a>
+            <a data-wa-general target="_blank" rel="noopener" class="btn-ghost h-12 px-7">
+              <svg class="h-5 w-5" viewBox="0 0 32 32" aria-hidden="true"><use href="#i-wa"/></svg>
+              Chat with us
+            </a>
+          </div>
+        </div>
+
+        <!-- Picture -->
+        <div class="hero-pic relative mx-auto w-full max-w-[400px] sm:max-w-[380px] lg:max-w-[480px] reveal" style="--d:.15s">
+          <div class="arch-frame" aria-hidden="true"></div>
+          <!-- Banner slideshow: add or remove <img class="hero-slide"> lines to change the photos -->
+          <figure id="heroSlides" class="arch relative" aria-roledescription="carousel" aria-label="Featured looks">
+            <img src="images/brand/hero-trio.jpg" alt="Three women wearing pleated collared dresses in red, ivory and green"
+                 width="768" height="1376" fetchpriority="high" class="hero-slide is-active">
+            <img src="images/brand/hero-ombre.jpg" alt="Rose and emerald ombré anarkali" width="853" height="1280" loading="lazy" class="hero-slide">
+            <img src="images/brand/hero-emerald.jpg" alt="Emerald festive flare dress" width="900" height="1350" loading="lazy" class="hero-slide">
+            <img src="images/brand/hero-red.jpg" alt="Red embroidered anarkali" width="853" height="1280" loading="lazy" class="hero-slide">
+          </figure>
+          <div id="heroDots" class="hero-dots" aria-label="Choose banner photo"></div>
+          <figure class="hero-badge">
+            <img src="images/brand/hero-festive.jpg" alt="Ivory festive flare dress" width="447" height="800" loading="lazy" class="h-full w-full object-cover object-top">
+          </figure>
+        </div>
+      </div>
+      <svg class="block w-full h-6 sm:h-10 text-cream" viewBox="0 0 1440 40" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 40V22C240 2 480 0 720 12s480 30 720 10v18z"/></svg>
+    </section>
+
+    <!-- ================= COLLECTION ================= -->
+    <section id="collection" class="relative py-14 sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto px-2 reveal">
+          <p class="font-script text-gold-dark text-3xl">Our pieces</p>
+          <h2 class="font-display text-[clamp(2.1rem,5vw,3.25rem)] leading-tight text-wine mt-1">The Collection</h2>
+          <p class="mt-4 text-ink/70 text-[16px] sm:text-[17px]">
+            Tap any photo to see it up close. Choose your size, then send your order straight to us on WhatsApp — we'll confirm availability and delivery.
+          </p>
+        </div>
+
+        <div id="productGrid" class="mt-10 sm:mt-14 grid grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-x-3 gap-y-8 sm:gap-x-6 sm:gap-y-12" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="about relative py-16 sm:py-20 lg:py-28 bg-blush/50 overflow-hidden">
+      <div class="mx-auto max-w-6xl px-5 sm:px-6 lg:px-8 grid md:grid-cols-[minmax(0,.9fr)_minmax(0,1.1fr)] gap-12 md:gap-14 lg:gap-20 items-center">
+        <div class="relative mx-auto w-full max-w-[380px] md:max-w-none reveal">
+          <div class="about-frame" aria-hidden="true"></div>
+          <figure class="about-photo">
+            <img src="images/brand/about.jpg" alt="Ivory floral print anarkali with dupatta from Anu's Collection" width="900" height="1350" loading="lazy" class="h-full w-full object-cover object-[center_25%]">
+          </figure>
+          <img src="images/brand/logo.png" alt="" width="96" height="96" loading="lazy" class="about-seal">
+        </div>
+
+        <div class="text-center md:text-left reveal" style="--d:.12s">
+          <p class="font-script text-gold-dark text-3xl">Our story</p>
+          <h2 class="font-display text-[clamp(2.1rem,5vw,3.25rem)] leading-tight text-wine mt-1">About Anu's Collection</h2>
+          <div class="ornament ornament-dark my-6 mx-auto md:mx-0" aria-hidden="true"><span></span><i></i><span></span></div>
+          <div class="space-y-4 text-ink/75 text-[16px] sm:text-[17px] leading-relaxed max-w-xl mx-auto md:mx-0">
+            <p>Anu's Collection is a women's clothing boutique built around one simple idea: every woman deserves clothes that make her feel graceful, confident and completely herself.</p>
+            <p>Each piece is chosen by hand for its fabric, its fit and the small details that make it special, from embroidered yokes and soft pleats to flowing anarkali flares. We keep the collection small and thoughtfully curated, with something for festive days and everyday wear alike.</p>
+            <p>Shopping with us is personal. Send us a message on WhatsApp and we'll help you with sizes, colours and delivery.</p>
+          </div>
+
+          <ul class="mt-9 grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 text-left">
+            <li class="about-point">
+              <svg class="h-5 w-5 text-gold-dark" aria-hidden="true"><use href="#i-sparkles"/></svg>
+              <span><b>Hand-picked</b>Every piece chosen with care</span>
+            </li>
+            <li class="about-point">
+              <svg class="h-5 w-5 text-gold-dark" aria-hidden="true"><use href="#i-ruler"/></svg>
+              <span><b>Sizes S–XXL</b>Ask us about fit any time</span>
+            </li>
+            <li class="about-point">
+              <svg class="h-5 w-5 text-gold-dark" aria-hidden="true"><use href="#i-message-circle-heart"/></svg>
+              <span><b>Easy ordering</b>Order directly on WhatsApp</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer id="contact" class="relative bg-wine text-cream overflow-hidden">
+    <div class="hero-pattern absolute inset-0 opacity-60 pointer-events-none" aria-hidden="true"></div>
+    <div class="relative mx-auto max-w-7xl px-5 sm:px-6 lg:px-8 pt-14 pb-8 sm:pt-20">
+      <div class="flex flex-col items-center text-center">
+        <img src="images/brand/logo.png" alt="Anu's Collection logo" width="96" height="96" loading="lazy" class="h-24 w-24 rounded-full ring-1 ring-gold/40">
+        <h2 class="mt-5 font-display text-3xl sm:text-4xl">Anu's Collection</h2>
+        <p class="mt-2 font-display italic text-gold-light text-xl">Elegance in Every Thread</p>
+        <p class="mt-4 max-w-md text-cream/75 font-light">
+          Have a question about a size, colour or delivery? Message us on WhatsApp — we usually reply the same day.
+        </p>
+        <a data-wa-general target="_blank" rel="noopener" class="wa-btn mt-7 h-12 px-7 text-[15px]">
+          <svg class="h-5 w-5" viewBox="0 0 32 32" aria-hidden="true"><use href="#i-wa"/></svg>
+          Chat on WhatsApp
+        </a>
+        <p class="mt-3 text-sm text-cream/70 tracking-wide whitespace-nowrap">+91 83040 33926</p>
+
+        <nav class="mt-10 flex flex-wrap justify-center gap-x-8 gap-y-2 text-sm text-cream/80" aria-label="Footer">
+          <a href="#home" class="hover:text-gold-light transition-colors">Home</a>
+          <a href="#collection" class="hover:text-gold-light transition-colors">Collections</a>
+          <a href="#about" class="hover:text-gold-light transition-colors">About</a>
+          <a href="#contact" class="hover:text-gold-light transition-colors">Contact</a>
+        </nav>
+      </div>
+      <div class="mt-10 pt-6 border-t border-cream/15 text-center text-xs sm:text-sm text-cream/60">
+        © <span id="year">2026</span> Anu's Collection. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp (mobile & tablet) -->
+  <a data-wa-general target="_blank" rel="noopener" class="wa-float lg:hidden" aria-label="Chat on WhatsApp">
+    <svg class="h-7 w-7" viewBox="0 0 32 32" aria-hidden="true"><use href="#i-wa"/></svg>
+  </a>
+
+  <!-- ================= PRODUCT LIGHTBOX ================= -->
+  <div id="lightbox" class="lb" role="dialog" aria-modal="true" aria-labelledby="lbName" hidden>
+    <div class="lb-backdrop" data-close></div>
+    <div class="lb-panel">
+      <button class="lb-close" data-close aria-label="Close"><svg class="h-6 w-6" aria-hidden="true"><use href="#i-x"/></svg></button>
+
+      <div class="lb-media">
+        <div id="lbTrack" class="lb-track" tabindex="0" aria-label="Product photos"></div>
+        <button id="lbPrev" class="lb-arrow left-3" aria-label="Previous photo"><svg class="h-6 w-6" aria-hidden="true"><use href="#i-chevron-left"/></svg></button>
+        <button id="lbNext" class="lb-arrow right-3" aria-label="Next photo"><svg class="h-6 w-6" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+        <p id="lbCount" class="lb-count"></p>
+      </div>
+
+      <div class="lb-info">
+        <p id="lbCat" class="text-xs uppercase tracking-[.18em] text-gold-dark"></p>
+        <h3 id="lbName" class="mt-2 font-display text-[clamp(1.6rem,3vw,2.2rem)] leading-tight text-wine"></h3>
+        <p id="lbPrice" class="mt-3 text-2xl font-medium text-ink whitespace-nowrap"></p>
+        <p id="lbDesc" class="mt-4 text-ink/75 leading-relaxed"></p>
+        <div id="lbThumbs" class="mt-6 flex gap-2 flex-wrap"></div>
+        <div id="lbSizesWrap" class="mt-6">
+          <p class="text-sm font-medium text-ink/80">Select size</p>
+          <div id="lbSizes" class="mt-2 flex flex-wrap gap-2" role="radiogroup" aria-label="Size"></div>
+          <p id="lbHint" class="size-hint" aria-live="polite"></p>
+        </div>
+        <a id="lbOrder" target="_blank" rel="noopener" class="wa-btn mt-7 h-12 w-full text-[15px]">
+          <svg class="h-5 w-5" viewBox="0 0 32 32" aria-hidden="true"><use href="#i-wa"/></svg>
+          Order on WhatsApp
+        </a>
+        <p class="mt-3 text-xs text-ink/55 text-center">Opens WhatsApp with your order details filled in.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Icons: Lucide (ISC licence) + WhatsApp brand mark -->
+  <svg width="0" height="0" class="absolute" aria-hidden="true">
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16" /> <path d="M4 12h16" /> <path d="M4 19h16" /></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14" /> <path d="m19 12-7 7-7-7" /></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6" /></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6" /></symbol>
+    <symbol id="i-maximize-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6" /> <path d="m21 3-7 7" /> <path d="m3 21 7-7" /> <path d="M9 21H3v-6" /></symbol>
+    <symbol id="i-images" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 11-1.296-1.296a2.4 2.4 0 0 0-3.408 0L11 16" /> <path d="M4 8a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2" /> <circle cx="13" cy="7" r="1" fill="currentColor" /> <rect x="8" y="2" width="14" height="14" rx="2" /></symbol>
+    <symbol id="i-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" /> <path d="M20 2v4" /> <path d="M22 4h-4" /> <circle cx="4" cy="20" r="2" /></symbol>
+    <symbol id="i-ruler" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z" /> <path d="m14.5 12.5 2-2" /> <path d="m11.5 9.5 2-2" /> <path d="m8.5 6.5 2-2" /> <path d="m17.5 15.5 2-2" /></symbol>
+    <symbol id="i-message-circle-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /> <path d="M7.828 13.07A3 3 0 0 1 12 8.764a3 3 0 0 1 5.004 2.224 3 3 0 0 1-.832 2.083l-3.447 3.62a1 1 0 0 1-1.45-.001z" /></symbol>
+    <symbol id="i-wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16.04 3C9.08 3 3.43 8.62 3.43 15.55c0 2.22.59 4.38 1.7 6.29L3.33 28.5l6.83-1.78a12.6 12.6 0 0 0 5.88 1.48h.01c6.96 0 12.62-5.63 12.62-12.56C28.67 8.62 23 3 16.04 3Zm0 22.99h-.01c-1.89 0-3.74-.5-5.35-1.46l-.38-.23-4.05 1.06 1.08-3.94-.25-.4a10.36 10.36 0 0 1-1.6-5.5c0-5.75 4.7-10.43 10.48-10.43 5.78 0 10.48 4.68 10.48 10.44 0 5.76-4.7 10.46-10.4 10.46Zm5.74-7.82c-.31-.16-1.86-.92-2.15-1.02-.29-.1-.5-.16-.71.16-.21.31-.81 1.02-1 1.23-.18.2-.37.23-.68.08-.31-.16-1.33-.49-2.53-1.56-.93-.83-1.56-1.86-1.75-2.17-.18-.31-.02-.48.14-.64.14-.14.31-.37.47-.55.16-.18.21-.31.31-.52.1-.2.05-.39-.03-.55-.08-.15-.71-1.7-.97-2.33-.26-.61-.52-.53-.71-.54h-.6c-.21 0-.55.08-.84.39-.29.31-1.1 1.07-1.1 2.62 0 1.54 1.13 3.04 1.29 3.25.16.2 2.22 3.38 5.37 4.74.75.32 1.34.52 1.8.66.75.24 1.44.2 1.98.12.6-.09 1.86-.76 2.12-1.49.26-.73.26-1.36.18-1.49-.08-.13-.29-.21-.6-.36Z"/></symbol>
+  </svg>
+
+  <!-- Product data (edit this file to add products) -->
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
